@@ -1,23 +1,23 @@
 {
-  "updated_iso": "2026-12-29T02:00:58.303230+05:00",
-  "updated_display": "29 Dec 2026, 2:00 AM +05",
+  "updated_iso": "2026-12-29T08:55:11.673107+05:00",
+  "updated_display": "29 Dec 2026, 8:55 AM +05",
   "alert_threshold_inr": 200.0,
-  "current_rate": 0.00772866,
+  "current_rate": 0.00774814,
   "analytics": {
-    "current_inr": 154573.2,
-    "ma_24h": 153212.81666666665,
-    "ma_7d": 157238.95476190475,
-    "ma_30d": 159706.82722222223,
-    "stddev_7d": 3400.7421302249377,
-    "slope_7d": -32.209156801832286,
-    "zscore": -0.78387441911934,
+    "current_inr": 154962.8,
+    "ma_24h": 153276.59166666667,
+    "ma_7d": 157214.75119047618,
+    "ma_30d": 159705.11111111112,
+    "stddev_7d": 3387.8917113532016,
+    "slope_7d": -32.01760036190392,
+    "zscore": -0.6647057764360209,
     "high_30d": 164240.0,
     "low_30d": 150696.0,
-    "pct_from_high_30d": -5.88577691183633,
-    "pct_from_low_30d": 2.5728619206880152,
+    "pct_from_high_30d": -5.648563078421829,
+    "pct_from_low_30d": 2.8313956574826062,
     "advisory": "Near recent average \u2014 no strong signal either way.",
     "level": "neutral",
-    "data_points": 2167
+    "data_points": 2168
   },
   "history": [
     {
@@ -19522,6 +19522,15 @@
       "change": -111.0,
       "pct_change": -0.07175910661851695,
       "direction": "DOWN"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:55:11",
+      "rate": 0.00774814,
+      "inr": 154962.8,
+      "change": 389.5999999999767,
+      "pct_change": 0.2520488674621323,
+      "direction": "UP"
     }
   ]
 }
