@@ -1,8 +1,8 @@
 {
-  "rate": 0.00764073,
-  "inr_amount": 152814.6,
-  "timestamp": "2026-12-30T13:29:49.851632+05:00",
-  "timestamp_display": "2026-12-30 13:29 +05",
-  "timestamp_time": "1:29 PM",
+  "rate": 0.00764543,
+  "inr_amount": 152908.6,
+  "timestamp": "2026-12-30T21:27:51.649065+05:00",
+  "timestamp_display": "2026-12-30 21:27 +05",
+  "timestamp_time": "9:27 PM",
   "source": "wise"
 }
