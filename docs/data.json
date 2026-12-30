@@ -1,23 +1,23 @@
 {
-  "updated_iso": "2026-12-30T06:28:39.470141+05:00",
-  "updated_display": "30 Dec 2026, 6:28 AM +05",
+  "updated_iso": "2026-12-30T13:29:49.851632+05:00",
+  "updated_display": "30 Dec 2026, 1:29 PM +05",
   "alert_threshold_inr": 200.0,
-  "current_rate": 0.0076106,
+  "current_rate": 0.00764073,
   "analytics": {
-    "current_inr": 152212.0,
-    "ma_24h": 153294.57083333333,
-    "ma_7d": 157119.69523809524,
-    "ma_30d": 159694.29055555555,
-    "stddev_7d": 3375.1417653790327,
-    "slope_7d": -31.873588859433216,
-    "zscore": -1.454070844797271,
+    "current_inr": 152814.6,
+    "ma_24h": 153302.98333333334,
+    "ma_7d": 157088.88452380954,
+    "ma_30d": 159691.08041666666,
+    "stddev_7d": 3367.039339898949,
+    "slope_7d": -31.77935863286366,
+    "zscore": -1.269448940842435,
     "high_30d": 164240.0,
     "low_30d": 150696.0,
-    "pct_from_high_30d": -7.323429128105212,
-    "pct_from_low_30d": 1.0059988320857887,
+    "pct_from_high_30d": -6.9565270336093485,
+    "pct_from_low_30d": 1.4058767319636922,
     "advisory": "BELOW avg & still falling \u2014 holding is risky; downtrend not exhausted.",
     "level": "hold-risky",
-    "data_points": 2171
+    "data_points": 2172
   },
   "history": [
     {
@@ -19558,6 +19558,15 @@
       "change": -83.60000000000582,
       "pct_change": -0.05489324708002451,
       "direction": "DOWN"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "13:29:49",
+      "rate": 0.00764073,
+      "inr": 152814.6,
+      "change": 602.6000000000058,
+      "pct_change": 0.3958951988016751,
+      "direction": "UP"
     }
   ]
 }
