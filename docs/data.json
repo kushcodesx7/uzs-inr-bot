@@ -1,23 +1,23 @@
 {
-  "updated_iso": "2027-01-02T03:08:57.353342+05:00",
-  "updated_display": "02 Jan 2027, 3:08 AM +05",
+  "updated_iso": "2027-01-02T07:51:08.791993+05:00",
+  "updated_display": "02 Jan 2027, 7:51 AM +05",
   "alert_threshold_inr": 200.0,
   "current_rate": 0.00761115,
   "analytics": {
     "current_inr": 152223.0,
-    "ma_24h": 153283.88333333333,
-    "ma_7d": 156797.6994047619,
-    "ma_30d": 159650.20333333334,
-    "stddev_7d": 3289.3469632681727,
-    "slope_7d": -30.92734674444647,
-    "zscore": -1.390762195611205,
+    "ma_24h": 153278.175,
+    "ma_7d": 156764.81845238095,
+    "ma_30d": 159645.62708333333,
+    "stddev_7d": 3279.6790197209243,
+    "slope_7d": -30.824694785926226,
+    "zscore": -1.3848362675343213,
     "high_30d": 164240.0,
     "low_30d": 150696.0,
     "pct_from_high_30d": -7.31673161227472,
     "pct_from_low_30d": 1.0132982959069916,
     "advisory": "BELOW avg & still falling \u2014 holding is risky; downtrend not exhausted.",
     "level": "hold-risky",
-    "data_points": 2181
+    "data_points": 2182
   },
   "history": [
     {
@@ -19643,6 +19643,15 @@
     {
       "date": "2027-01-02",
       "time": "03:08:57",
+      "rate": 0.00761115,
+      "inr": 152223.0,
+      "change": 0.0,
+      "pct_change": 0.0,
+      "direction": "FLAT"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "07:51:08",
       "rate": 0.00761115,
       "inr": 152223.0,
       "change": 0.0,
